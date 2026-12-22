@@ -101,3 +101,27 @@
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:720px){.monogram.cwd-monogram{width:35px;height:37px}.radio-grid{grid-template-columns:1fr}.gallery-slide{grid-template-columns:1fr;min-height:0}.gallery-slide figcaption{padding:20px}.photo-gallery{padding:12px}.gallery-picture img{max-height:400px}.gallery-thumbs button{flex-basis:84px}.gallery-controls{gap:12px}.gallery-arrow{width:40px;height:40px}.media-subheading{align-items:flex-start;flex-direction:column}.news-cover img{aspect-ratio:16/9}.radio-card{padding:20px}}
 @media(prefers-reduced-motion:reduce){.gallery-progress-track span{transition:none}}
+
+/* Refined editorial artwork, portrait and media cards */
+.portrait-about{grid-template-columns:minmax(220px,.82fr) minmax(0,1.18fr);gap:clamp(35px,7vw,100px);align-items:center}
+.about-portrait{margin:0;width:min(100%,330px);justify-self:center;border-radius:8px;overflow:hidden;background:#d9e0e4;box-shadow:0 12px 30px #0d254019;border:1px solid #cbd5da}
+.about-portrait img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 55%}
+.about-copy h2{margin:0 0 22px}
+.about-copy p:last-child{margin-bottom:0}
+.research-art{display:flex;align-items:center;justify-content:center;background-image:none;background-repeat:initial}
+.research-art::before{content:"";display:block;width:66.6667%;aspect-ratio:1;flex:none;background-image:url("research-clipart.webp");background-size:300% 200%;background-repeat:no-repeat;background-position:var(--clip-position)}
+.atlas-currency,.atlas-bhutan,.atlas-food{background:linear-gradient(180deg,#cfe5f4,#c6e2f5)}
+.atlas-aml,.atlas-data,.atlas-diplomacy{background:linear-gradient(180deg,#fbf3e4,#fcf5e9)}
+.atlas-currency{--clip-position:0% 0%}.atlas-aml{--clip-position:50% 0%}.atlas-bhutan{--clip-position:100% 0%}
+.atlas-data{--clip-position:0% 100%}.atlas-food{--clip-position:50% 100%}.atlas-diplomacy{--clip-position:100% 100%}
+.detail-visual.research-art{height:clamp(215px,36vw,360px);aspect-ratio:auto}
+.detail-visual.research-art::before{height:100%;width:auto;aspect-ratio:1}
+.project-media.prototype{position:relative}
+.project-media.prototype img{position:absolute;left:0;top:-33.7%;width:222%;height:auto;max-width:none;object-fit:unset}
+.afn-logo-link{display:flex;align-items:center;justify-content:center;width:124px;flex:0 0 124px}
+.afn-logo{width:124px;height:auto;object-fit:contain}
+.radio-top{gap:15px}
+.journal-card{display:flex;flex-direction:column}
+.journal-card .card-body{height:auto;flex:1}
+.journal-card .news-cover figcaption{min-height:25px}
+@media(max-width:720px){.portrait-about{grid-template-columns:1fr;gap:28px}.about-portrait{width:min(100%,290px)}.about-copy h2{margin-bottom:17px}.afn-logo-link{width:105px;flex-basis:105px}.afn-logo{width:105px}.detail-visual.research-art{height:clamp(210px,65vw,300px)}}

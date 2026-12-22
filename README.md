@@ -1,4 +1,4 @@
-# Chase W. Drayer — Professional Portfolio
+# Chase W. Drayer | Professional Portfolio
 
 A static portfolio showcasing selected research in global policy, information studies, digital currencies, and data analysis. Hosted using GitHub Pages.
 

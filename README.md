@@ -10,4 +10,4 @@ The media portfolio includes six bylined DVIDS news stories, two selected AFN ra
 
 To update the site, edit the files on `main`; GitHub Pages deploys from the root of that branch.
 
-Career profiles link to relevant project pages; résumé PDF buttons should be added only after the author approves finished files. The research lab contains two illustrative interactive calculators and clearly marked independent work in progress. Search metadata and sitemap.xml support discovery; submission to Google Search Console is a separate account-side step. Cloudflare Web Analytics uses the provided public site beacon on all HTML pages. No DNS change or secret key is needed.
+Career profiles link to relevant project pages; résumé PDF buttons should be added only after the author approves finished files. Search metadata and sitemap.xml support discovery; submission to Google Search Console is a separate account-side step. Cloudflare Web Analytics uses the provided public site beacon on all HTML pages. No DNS change or secret key is needed.

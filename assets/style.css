@@ -457,3 +457,11 @@ body:has(#research .bento-grid) .contact-links a:hover{background:#224b69}
  .media-portfolio .media-card .card-body,.media-portfolio .radio-card{padding:18px}
  .media-portfolio .gallery-slide figcaption{padding:20px}
 }
+
+/* Final résumé downloads and consistent media section hierarchy */
+.career-card .resume-download{margin-top:auto;align-self:flex-start;text-decoration:none}
+.media-portfolio .section-heading{display:block}
+.media-portfolio .section-heading>div>p:not(.eyebrow){margin-top:9px;max-width:760px;text-align:left}
+.media-portfolio .logo-cover{background:#f4f7fa}
+.media-portfolio .logo-cover img{object-fit:contain!important;padding:24px;box-sizing:border-box;background:#f4f7fa}
+.media-portfolio .logo-cover figcaption a{color:inherit;text-decoration:underline}

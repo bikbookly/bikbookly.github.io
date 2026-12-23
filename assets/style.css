@@ -396,3 +396,64 @@ body:has(#research .bento-grid) .contact-links a:hover{background:#224b69}
  #research .bento-grid:has(>.project-card[hidden]) .bento-food .visual-food{aspect-ratio:auto;height:auto;min-height:0}
  #research .bento-grid:has(>.project-card[hidden]) .bento-food .food-process-illustration{max-height:180px}
 }
+
+
+/* Media portfolio — same editorial blue-gray surfaces, white cards and navy accents as the homepage. */
+.media-portfolio .media-hero{background:#0d2540;color:#fff;padding:55px 0 65px}
+.media-portfolio .media-hero .detail-meta,.media-portfolio .media-hero .back-link{color:#b9d7e9}
+.media-portfolio .media-hero p{color:#d9e8f2}
+.media-portfolio .media-hero .button.outline{border:1px solid #7695ac;border-radius:6px;color:#f6fafd}
+.media-portfolio .media-hero .button.outline:hover{background:#244a66}
+.media-portfolio :is(#military,#journalism){background:#dce7ee;border-top:1px solid #c0d2dd}
+.media-portfolio :is(#photography,#archive){background:#e8eff3;border-top:1px solid #c9d9e2}
+.media-portfolio .media-bento{gap:18px;align-items:stretch}
+.media-portfolio :is(.media-card,.radio-card,.archive-link){background:#fff;border:1px solid #9fb7c7;border-radius:11px;box-shadow:0 4px 15px #18354d1a;overflow:hidden}
+.media-portfolio .media-card{min-width:0;min-height:0;display:flex;flex-direction:column}
+.media-portfolio .media-card:hover,.media-portfolio .archive-link:hover{border-color:#688fa8;box-shadow:0 10px 24px #12334d2e}
+.media-portfolio .media-card .card-body{height:auto;flex:1;padding:19px 20px;min-width:0}
+.media-portfolio .media-card .project-meta{margin-bottom:9px;font-size:10.5px;letter-spacing:.01em}
+.media-portfolio .media-card h3{font-size:24px;line-height:1.15;color:#15283e;margin:0 0 9px}
+.media-portfolio .media-card p{font-size:14px;line-height:1.48;color:#465d70;margin:0 0 13px}
+.media-portfolio .media-card .card-link{margin-top:auto;color:#245d88;font-size:12px}
+.media-portfolio .media-card .project-format{font-size:11px;color:#627b8d;margin-top:5px}
+.media-portfolio .media-card .news-cover{background:#fff;border-bottom:1px solid #dbe3e9;min-width:0}
+.media-portfolio .media-card .news-cover img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.media-portfolio .media-card .news-cover figcaption{background:#f0f5f8;color:#4d6578;font-size:10px;padding:7px 10px;border:0}
+.media-portfolio .media-card.text-news{background:#fff}
+.media-portfolio .media-card.text-news .card-body{border-top:none;justify-content:center}
+.media-portfolio .media-bento>.media-card:first-child{background:#0d2540;border-color:#0d2540;color:white;box-shadow:0 5px 18px #0d254035}
+.media-portfolio .media-bento>.media-card:first-child .card-body{background:#0d2540;border-color:#0d2540}
+.media-portfolio .media-bento>.media-card:first-child :is(h3,h3 a,.card-link){color:#fff}
+.media-portfolio .media-bento>.media-card:first-child p{color:#d9e8f2}
+.media-portfolio .media-bento>.media-card:first-child :is(.project-meta,.project-meta span,.project-format){color:#b9d7e9}
+.media-portfolio .radio-card{padding:24px;min-width:0}
+.media-portfolio .radio-card .radio-top{align-items:center}
+.media-portfolio .radio-card audio{background:#f2f7fa;border-radius:12px}
+.media-portfolio .photo-gallery{border:1px solid #9fb7c7;border-radius:11px;box-shadow:0 5px 18px #0d254035;background:#0d2540}
+.media-portfolio .gallery-stage{border-radius:8px;border:1px solid #42647e}
+.media-portfolio .gallery-slide figcaption{background:#173c56}
+.media-portfolio .archive-link{padding:18px 22px;border-radius:9px}
+.media-portfolio .media-source{color:#31566e}
+.media-portfolio .media-credit{padding-top:25px}
+@media(min-width:1151px){
+ .media-portfolio .media-bento{grid-template-columns:repeat(12,minmax(0,1fr))}
+ .media-portfolio .media-bento>.media-card{grid-column:span 3}
+ .media-portfolio .media-bento>.media-card:nth-child(-n+2){grid-column:span 6;min-height:260px}
+ .media-portfolio .media-bento>.media-card:nth-child(-n+2):not(.text-news){display:grid;grid-template-columns:minmax(0,45%) minmax(0,55%);align-items:stretch}
+ .media-portfolio .media-bento>.media-card:nth-child(-n+2):not(.text-news) .news-cover{display:flex;flex-direction:column;min-height:0;border-bottom:0}
+ .media-portfolio .media-bento>.media-card:nth-child(-n+2):not(.text-news) .news-cover a{flex:1;min-height:0;display:block;position:relative}
+ .media-portfolio .media-bento>.media-card:nth-child(-n+2):not(.text-news) .news-cover img{position:absolute;inset:0;height:100%;width:100%;object-fit:cover;aspect-ratio:auto}
+ .media-portfolio .media-bento>.media-card:nth-child(-n+2):not(.text-news) .card-body{justify-content:center;border-left:1px solid #dbe3e9}
+ .media-portfolio .media-bento>.media-card:nth-child(-n+2):not(.text-news) .card-body h3{font-size:25px}
+ .media-portfolio .media-bento>.media-card:nth-child(n+3) h3{font-size:22px}
+ .media-portfolio .media-bento>.media-card:nth-child(n+3) .card-body{padding:17px 16px}
+}
+@media(max-width:1150px) and (min-width:661px){
+ .media-portfolio .media-bento{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:660px){
+ .media-portfolio .media-bento{grid-template-columns:1fr;gap:14px}
+ .media-portfolio .media-hero{padding:36px 0 43px}
+ .media-portfolio .media-card .card-body,.media-portfolio .radio-card{padding:18px}
+ .media-portfolio .gallery-slide figcaption{padding:20px}
+}

@@ -363,3 +363,36 @@ a.project-card:focus-visible,a.hero-feature:focus-visible{outline:3px solid #bb7
  #research:has(.filter-row [data-filter="finance"].active) .bento-grid>.project-card:not([hidden]){grid-column:span 2}
  #research:has(.filter-row [data-filter="finance"].active) .bento-grid>.project-card:not([hidden]):last-child:nth-child(odd){grid-column:span 2}
 }
+
+/* Homepage: a unified family of high-contrast editorial surfaces. */
+body:has(#research .bento-grid) .hero{background:#edf3f7}
+body:has(#research .bento-grid) .hero-feature{border-radius:11px;overflow:hidden;border:1px solid #9fb7c7;box-shadow:0 5px 20px #18354d26}
+body:has(#research .bento-grid) .hero-feature .feature-bottom{justify-content:flex-start}
+body:has(#research .bento-grid) :is(#media,#experience,#skills){background:#e8eff3;border-top:1px solid #c9d9e2}
+body:has(#research .bento-grid) :is(#about,#resumes,#leadership){background:#dce7ee;border-top:1px solid #c0d2dd}
+body:has(#research .bento-grid) :is(.media-home-card,.experience-grid article,.career-card,.skill-card,.recognition-card,.about-portrait,.about-copy){background:#fff;border:1px solid #9fb7c7;border-radius:11px;box-shadow:0 4px 15px #18354d1a}
+body:has(#research .bento-grid) .experience-grid{gap:18px}
+body:has(#research .bento-grid) .experience-grid article{padding:24px;display:flex;flex-direction:column;min-width:0}
+body:has(#research .bento-grid) .experience-grid article .card-link{margin-top:auto}
+body:has(#research .bento-grid) .about-copy{padding:clamp(22px,3vw,35px)}
+body:has(#research .bento-grid) .about-portrait{width:min(100%,355px);align-self:center}
+body:has(#research .bento-grid) .contact{background:#0d2540}
+body:has(#research .bento-grid) .contact-links a{background:#173c56;border:1px solid #41647d;border-radius:9px;padding:15px 18px;box-shadow:0 4px 15px #0002}
+body:has(#research .bento-grid) .contact-links a:hover{background:#224b69}
+#research .bento-grid .bento-food .visual-food{display:flex;flex-direction:column;justify-content:center;background:white;gap:0;padding:5px 0 0;min-height:0}
+#research .bento-grid .bento-food .food-composition{padding:8px 9px 2px;gap:7px;flex:0 0 auto}
+#research .bento-grid .bento-food .food-composition .food-case img{height:43px}
+#research .bento-grid .bento-food .food-composition .food-case strong{min-height:25px}
+#research .bento-grid .bento-food .food-process-illustration{display:block;width:100%;height:auto;max-height:150px;object-fit:contain;object-position:center;background:#fff;margin:2px auto 4px;flex:0 1 auto}
+#research .bento-grid .card-region-map .summit-map-label{stroke:#fff;stroke-width:3.5px;fill:#112b41}
+#research .bento-grid .visual-region{background:#dceaf0}
+@media(max-width:900px){
+ #research .bento-grid .bento-food .visual-food{aspect-ratio:auto;height:auto;min-height:0}
+ #research .bento-grid .bento-food .food-process-illustration{max-height:180px}
+ #research .bento-grid .bento-food .food-composition .food-case img{height:57px}
+ body:has(#research .bento-grid) .experience-grid article{padding:20px}
+}
+@media(min-width:901px){
+ #research .bento-grid:has(>.project-card[hidden]) .bento-food .visual-food{aspect-ratio:auto;height:auto;min-height:0}
+ #research .bento-grid:has(>.project-card[hidden]) .bento-food .food-process-illustration{max-height:180px}
+}

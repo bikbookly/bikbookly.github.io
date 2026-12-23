@@ -465,3 +465,10 @@ body:has(#research .bento-grid) .contact-links a:hover{background:#224b69}
 .media-portfolio .logo-cover{background:#f4f7fa}
 .media-portfolio .logo-cover img{object-fit:contain!important;padding:24px;box-sizing:border-box;background:#f4f7fa}
 .media-portfolio .logo-cover figcaption a{color:inherit;text-decoration:underline}
+
+.media-portfolio .logo-cover,.media-portfolio .logo-cover img{background:#fff}
+.media-preview-logos{display:flex;align-items:center;gap:18px;min-height:84px;margin:0 0 14px;position:relative;flex-wrap:wrap}
+.media-preview-logos img{width:auto;max-width:155px;height:65px;object-fit:contain}
+.media-preview-logos img.wuft-preview-logo{height:100px;margin:-7px 0 -7px;width:100px}
+.media-preview-logos .media-logo-credit{font-size:10px;color:#4f6473;position:absolute;bottom:0;right:0}
+@media(max-width:680px){.media-preview-logos .media-logo-credit{position:static;flex-basis:100%}}

@@ -365,7 +365,7 @@ a.project-card:focus-visible,a.hero-feature:focus-visible{outline:3px solid #bb7
 }
 
 /* Homepage: a unified family of high-contrast editorial surfaces. */
-body:has(#research .bento-grid) .hero{background:#edf3f7}
+body:has(#research .bento-grid) .hero{background:#0d2540}
 body:has(#research .bento-grid) .hero-feature{border-radius:11px;overflow:hidden;border:1px solid #9fb7c7;box-shadow:0 5px 20px #18354d26}
 body:has(#research .bento-grid) .hero-feature .feature-bottom{justify-content:flex-start}
 body:has(#research .bento-grid) :is(#media,#experience,#skills){background:#e8eff3;border-top:1px solid #c9d9e2}
